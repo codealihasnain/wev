@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="Wzzf1gGls_8F9C1MMKJnJ19ohp4qhvlPrVlizhfMsPw" />
+  <title>Dentist Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: 'Montserrat', sans-serif;
+  
+    }
+
+    nav {
+      background: #995d04;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+    }
+
+    .logo span {
+      margin-left: 10px;
+      font-size: 20px;
+      color: #000;
+    }
+
+    .nav-links a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .hero {
+ background-image: url(img/2);
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h5 {
+      letter-spacing: 2px;
+      font-size: 14px;
+      color: #050000;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+
+    .hero .btn {
+      background: #91e600;
+      color: #000;
+      padding: 12px 25px;
+      font-weight: bold;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+     .services-section {
+      text-align: center;
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .services-section h2 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .services-section p {
+      font-size: 14px;
+      color: #000000;
+      margin-bottom: 50px;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 250px;
+      background-color: #fff;
+      text-align: left;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+    }
+
+    .card h4 {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 15px 0 10px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #000000;
+      line-height: 1.6;
+    }
+.who-we-are {
+      display: flex;
+      flex-direction: row-reverse; /* Image on right */
+      align-items: stretch;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .who-we-are .image-side {
+      flex: 1;
+    }
+
+    .who-we-are .image-side img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .who-we-are .text-side {
+      flex: 1;
+      background-color: #0b1120; /* dark navy */
+      color: #fff;
+      padding: 60px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .text-side h2 {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+
+    .text-side p {
+      font-size: 15px;
+      color: #b0b0b0;
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+
+    .features {
+      display: flex;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .feature {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      max-width: 240px;
+    }
+
+    .feature i {
+      font-size: 28px;
+      color: #91e600;
+      margin-bottom: 10px;
+    }
+
+    .feature h4 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .feature p {
+      font-size: 14px;
+      color: #000000;
+      line-height: 1.6;
+    }
+      .box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 80px;
+    }
+
+    .box1-text {
+      flex: 1;
+      background: #006eff;
+      padding: 70px;
+      height: 510px;
+    }
+
+    .box1-text h1 {
+      font-size: 45px;
+      line-height: 1.3;
+      margin-bottom: 20px;
+    }
+
+    .box1-text p {
+      font-size: 16px;
+      margin-bottom: 30px;
+      color: #000000;
+    }
+
+    .explore-btn {
+      background: rgb(255, 255, 255);
+      color: rgb(0, 0, 0);
+      
+      border: 1px solid;
+      padding: 15px 30px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .box2-image {
+      flex: 1;
+    }
+
+    .box2-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .testimonial-section {
+      text-align: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .testimonial-section h2 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .testimonial-section p {
+      font-size: 14px;
+      color: #000000;
+      margin-bottom: 50px;
+    }
+
+    .testimonial-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .testimonial-card {
+      background-color: #fff;
+      padding: 30px 20px;
+      width: 300px;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .testimonial-card img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-card p {
+      font-size: 14px;
+      color: #000000;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .testimonial-card h4 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .testimonial-card span {
+      font-size: 13px;
+      color: #000000;
+    }
+   .consultants-section {
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 1300px;
+      margin: auto;
+    }
+
+    .consultants-section h2 {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .consultants-section p {
+      font-size: 15px;
+      color: #ffffff;
+      max-width: 600px;
+      margin: 0 auto 50px;
+    }
+
+    .consultant-cards {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .consultant-card {
+      background: #ffffff;
+      overflow: hidden;
+      width: 250px;
+    }
+
+    .consultant-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+    }
+    .appointment-section {
+      display: flex;
+      max-width: 1200px;
+      margin: 40px auto;
+      background-color: #27389c;
+      color: white;
+      overflow: hidden;
+    }
+    .appointment-img {
+      flex: 1;
+      background-image: url(img/15);
+      min-height: 450px;
+    }
+    .appointment-content {
+      flex: 1;
+      padding: 50px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .appointment-content h2 {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 40px;
+      line-height: 1.2;
+    }
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px 30px;
+    }
+    input, textarea {
+      background-color: transparent;
+      border: 1px solid #4364eb;
+      border-radius: 4px;
+      padding: 12px 15px;
+      color: #ffffff;
+      font-size: 14px;
+      font-family: inherit;
+      resize: none;
+    }
+    textarea {
+      grid-column: span 2;
+      height: 120px;
+    }
+       .footer {
+      padding: 60px 50px 20px;
+      background-color: #0c2091;
+      color: #fff;
+    }
+
+    .footer .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 50px;
+      max-width: 1200px;
+      margin: 0 auto 40px;
+    }
+
+    .footer h3 {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer ul li {
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: #bbb;
+    }
+
+    .footer .contact-info {
+      font-size: 14px;
+      color: #bbb;
+    }
+
+    .footer .phone {
+      font-weight: bold;
+      font-size: 18px;
+      color: #9ed02f;
+      margin-top: 10px;
+    }
+
+    .newsletter p {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: #000000;
+    }
+
+    .newsletter input[type="email"] {
+      padding: 12px 15px;
+      border-radius: 25px;
+      border: none;
+      width: 70%;
+      margin-right: 10px;
+      outline: none;
+    }
+
+    .newsletter button {
+      padding: 12px 20px;
+      background-color: #9ed02f;
+      border: none;
+      border-radius: 25px;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #000000;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #000000ff;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <nav>
+    <div class="logo">
+      <span>   <img src="img/1.webp" width="100px" /></span>
+    </div>
+    <div class="nav-links">
+      <a href="#">HOME</a>
+      <a href="#">ABOUT</a>
+      <a href="#">SERVICES</a>
+      <a href="#">OPENING HOUR</a>
+      <a href="#">BLOG</a>
+      <a href="#">PRICING</a>
+      <a href="#">ELEMENTS</a>
+      <a href="#">CONTACT</a>
+    </div>
+  </nav>
+  <section class="hero">
+    <h5>DON’T LOOK FURTHER, THIS IS YOUR DENTIST</h5>
+    <h1>Authentic Dental Service</h1>
+    <p>If you are looking at blank cassettes on the web, you may be very confused at the difference in price. 
+       You may see some for as low as $.17 each. You may be saying to yourself.</p>
+    <a href="#" class="btn">Get Started</a>
+  </section>
+<section class="services-section">
+    <h2>What we Offer to our Customers</h2>
+    <p>Who are in extremely love with eco friendly system.</p>
+
+    <div class="card-container">
+      <div class="card">
+        <img src="img/3" alt="Dental Service 1">
+        <h4>Popular Use Of The Internet</h4>
+        <p>Inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct women face higher conduct.</p>
+      </div>
+      <div class="card">
+        <img src="img/5" alt="Dental Service 2">
+        <h4>Protective Preventative</h4>
+        <p>Inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct women face higher conduct.</p>
+      </div>
+      <div class="card">
+        <img src="img/4" alt="Dental Service 3">
+        <h4>Download Free Songs</h4>
+        <p>Inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct women face higher conduct.</p>
+      </div>
+      <div class="card">
+        <img src="img/6" alt="Dental Service 4">
+        <h4>A Discount Toner Cartridge</h4>
+        <p>Inappropriate behavior is often laughed off as “boys will be boys,” women face higher conduct women face higher conduct.</p>
+      </div>
+    </div>
+  </section>
+   <section class="box">
+    <div class="box1-text">
+      <h5>WE ARE NEW BUT DOING GREAT</h5>
+      <h1>We give the power <br> back to the user</h1>
+      <p>Content marketing is nothing but offering users value. 
+         It is not just about traffic minion customers.</p>
+      <button class="explore-btn">Explore Us</button>
+    </div>
+
+    <div class="box2-image">
+      <img src="img/7" alt="Team working">
+    </div>
+   </section>
+    <section class="testimonial-section">
+    <h2>Feedback from our real clients</h2>
+    <p>It won’t be a bigger problem to find one video game lover in your neighbor. Since the introduction of Virtual Game.</p>
+
+    <div class="testimonial-container">
+      <div class="testimonial-card">
+        <img src="img/8" alt="Client 1">
+        <p>Here you can find the best accessory for your laptop, printer, scanner, speaker, hardware and more. Laptop accessory.</p>
+        <h4>Mark Alviro Wiens</h4>
+        <span>CEO at Google</span>
+      </div>
+      <div class="testimonial-card">
+        <img src="img/9" alt="Client 2">
+        <p>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker, projector, hardware and more.</p>
+        <h4>Mark Alviro Wiens</h4>
+        <span>CEO at Google</span>
+      </div>
+      <div class="testimonial-card">
+        <img src="img/10" alt="Client 3">
+        <p>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker, projector, hardware and more.</p>
+        <h4>Mark Alviro Wiens</h4>
+        <span>CEO at Google</span>
+      </div>
+    </div>
+  </section>
+   <section class="consultants-section">
+    <h2>Our Consultants</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+    <div class="consultant-cards">
+      <div class="consultant-card">
+        <img src="img/11" alt="Consultant 1">
+      </div>
+      <div class="consultant-card">
+        <img src="img/12" alt="Consultant 2">
+      </div>
+      <div class="consultant-card">
+        <img src="img/13" alt="Consultant 3">
+      </div>
+      <div class="consultant-card">
+        <img src="img/14" alt="Consultant 4">
+      </div>
+    </div>
+  </section>
+    <section class="appointment-section">
+    <div class="appointment-img" style="background-image: url('img/15');">
+    </div>
+    <div class="appointment-content">
+      <h2>Book an <br />Appointment</h2>
+      <form>
+        <input type="text" placeholder="Patient Name" />
+        <input type="text" placeholder="Phone" />
+        <input type="date" placeholder="Date of birth" />
+        <input type="date" placeholder="Appointment date" />
+        <input type="email" placeholder="Email address" />
+        <textarea placeholder="Message"></textarea>
+      </form>
+    </div>
+  </section>
+   <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Top Products</h3>
+        <ul>
+          <li>Managed Website</li>
+          <li>Manage Reputation</li>
+          <li>Power Tools</li>
+          <li>Marketing Service</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact Us</h3>
+        <div class="contact-info">
+          56/8, bir uttam qazi nuruzzaman road, west panthapath, kalabagan, Dhanmondi, Dhaka - 1205
+        </div>
+        <div class="phone">012-6532-568-9746</div>
+        <div class="phone">012-6532-568-97468</div>
+      </div>
+      <div class="newsletter">
+        <h3>Newsletter</h3>
+        <p>You can trust us. we only send promo offers, not a single spam.</p>
+        <form>
+          <input type="email" placeholder="Your Email Address">
+          <button type="submit">Subscribe →</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
